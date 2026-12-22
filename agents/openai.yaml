@@ -1,0 +1,4 @@
+interface:
+  display_name: "赛博食录 · 迷思破解叙事"
+  short_description: "从一帧可见的异样出发，把待定选题变成观众能跟着查的故事"
+  default_prompt: "请用 $saiboshilu-mystery 检验这个选题，找出能改变观众猜测的证据，设计标题、第一帧和追查过程，证据不够就说明缺口。"
