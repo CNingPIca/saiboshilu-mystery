@@ -6,14 +6,14 @@
 
 ## 安装到当前项目
 
-在想使用技能的项目根目录运行。下面的命令取回首个发布版本，目标目录应当尚不存在。
+在想使用技能的项目根目录运行。下面的命令取回当前主分支，目标目录应当尚不存在。
 
 ```sh
 mkdir -p .agents/skills
-git clone --depth 1 --branch v1.0.0 https://github.com/CNingPIca/saiboshilu-mystery.git .agents/skills/saiboshilu-mystery
+git clone --depth 1 --branch main https://github.com/CNingPIca/saiboshilu-mystery.git .agents/skills/saiboshilu-mystery
 ```
 
-也可以从 [v1.0.0](https://github.com/CNingPIca/saiboshilu-mystery/releases/tag/v1.0.0) 下载源码，解压后将含有 SKILL.md 的目录命名为 saiboshilu-mystery，放到项目的 .agents/skills/ 下。重开项目会话，输入 `$saiboshilu-mystery`。技能本身只含文档和界面配置，不需要安装脚本依赖。
+需要固定版本时，从 [GitHub Releases](https://github.com/CNingPIca/saiboshilu-mystery/releases) 选择对应标签下载源码，解压后将含有 SKILL.md 的目录命名为 saiboshilu-mystery，放到项目的 .agents/skills/ 下。重开项目会话，输入 `$saiboshilu-mystery`。技能本身只含文档和界面配置，不需要安装脚本依赖。
 
 ## 试一次
 
@@ -26,6 +26,7 @@ git clone --depth 1 --branch v1.0.0 https://github.com/CNingPIca/saiboshilu-myst
 ## 文件
 
 - [创作方法](SKILL.md) 说明如何筛选、设计调查、处理证据不足。
+- [从反常到生活里的疑问](references/audience-story.md) 练习封面与标题的分工、后半程多线收束和口播冷幽默。
 - [正片文案与后期制作](references/production.md) 包含栏目正片时间表、商单安排、画面配比和导出自查清单。
 - [Christophe 拉片记录](references/christophe.md) 收录 24 张封面的观察与 8 支片前两分钟的分段分析，含 60 个分段时间链接。
 - [迁移练习](references/fieldwork.md) 用虚构材料演示哪些发现适合短片，哪些值得往下追，哪些应该先放下。
