@@ -26,6 +26,7 @@ git clone --depth 1 --branch v1.0.0 https://github.com/CNingPIca/saiboshilu-myst
 ## 文件
 
 - [创作方法](SKILL.md) 说明如何筛选、设计调查、处理证据不足。
+- [正片文案与后期制作](references/production.md) 包含栏目正片时间表、商单安排、画面配比和导出自查清单。
 - [Christophe 拉片记录](references/christophe.md) 收录 24 张封面的观察与 8 支片前两分钟的分段分析，含 60 个分段时间链接。
 - [迁移练习](references/fieldwork.md) 用虚构材料演示哪些发现适合短片，哪些值得往下追，哪些应该先放下。
 
